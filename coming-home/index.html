@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Coming Home Survey</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, personal, quiet — a letter from one returned missionary to another.
+   IDEA: a mission journal page; the timeline questions hang off a travel path.
+   PICTURE: the form itself, one calm column, with a dotted path rail for the timeline.
+   COLOUR and TYPE: white ground, ink near-black, one deep Andean blue; Newsreader + Public Sans.
+   LAYOUT: modest header, form at once, sections as numbered groups, sticky submit bar. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10141b);--ink:light-dark(#16191f,#e9ecf1);--mute:light-dark(#5b6270,#9aa3b2);--line:light-dark(#dfe3ea,#2a313d);--field:light-dark(#f4f6f9,#171d27);--acc:light-dark(#1d4fa0,#7fa8ec);--acc2:light-dark(#e8eefa,#1a2740);--ok:light-dark(#1d6b45,#6fd3a0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Newsreader,Georgia,serif;font-weight:600;line-height:1.08;text-wrap:balance;margin:0}
+.wrap{max-width:720px;margin:0 auto;padding:0 max(5vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{border-bottom:1px solid var(--line);padding:clamp(28px,5vw,56px) 0 28px}
+header h1{font-size:clamp(32px,6vw,48px)}
+.sub{font-family:Newsreader,Georgia,serif;font-size:21px;color:var(--acc);margin:8px 0 20px;font-style:italic}
+.intro{color:var(--ink);max-width:62ch}
+.intro p{margin:0 0 12px}
+.howto{background:var(--acc2);border-radius:12px;padding:14px 16px;font-size:15px;margin-top:16px}
+.meta{color:var(--mute);font-size:14px;margin-top:10px}
+</style>
+<header>
+  <div class="wrap">
+    <h1>Coming Home: Returned Missionary Stories</h1>
+    <p class="sub">Help build a homecoming guide for missionaries returning home</p>
+    <div class="intro">
+      <p>My name is Ben Harris. I'm 22, and I served in the Ecuador Quito South Mission. When I came home, I had a hard time adjusting back to "normal" life. That led me to start talking with other returned missionaries, and now I'm gathering their stories to help make the return home easier for those who come after us. I'm reaching out because your experience could help someone going through the same thing.</p>
+      <p>This takes about 10 to 15 minutes. Short answers are great, and if there's anything else you'd like to share, please add it. Anything helps. Thank you!</p>
+    </div>
+    <div class="howto"><strong>Reply any way that works for you.</strong> Fill in this form, reply by email with the question numbers, or send a voice recording or video. Any response is welcome and wanted.</div>
+    <p class="meta">Every question is optional. When you're done, press <strong>Send my story</strong> at the bottom and it comes straight to me. Your draft is kept in this browser until then.</p>
+  </div>
+</header>
+
+<style>
+form{padding-bottom:120px}
+section.grp{padding:36px 0 8px}
+section.grp h2{font-size:28px;margin-bottom:18px}
+label,.lab{display:block;font-weight:600;margin-bottom:6px}
+.hint{display:block;font-weight:400;color:var(--mute);font-size:14px}
+input[type=text],input[type=date],input[type=number],textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--field);border:1px solid var(--line);border-radius:10px;padding:11px 13px;min-height:46px}
+textarea{min-height:110px;resize:vertical;line-height:1.55}
+input:focus-visible,textarea:focus-visible,button:focus-visible,.scale input:focus-visible+span{outline:3px solid var(--acc);outline-offset:2px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media(max-width:600px){.facts{grid-template-columns:minmax(0,1fr)}}
+.q{margin-bottom:26px}
+.qn{color:var(--acc);font-family:Newsreader,Georgia,serif;font-size:19px;margin-right:4px}
+.opt{font-weight:400;color:var(--mute);font-size:14px}
+</style>
+<form id="f" class="wrap" novalidate>
+
+  <section class="grp" aria-labelledby="h-facts">
+    <h2 id="h-facts">Quick facts</h2>
+    <div class="facts">
+      <div><label for="name">Name <span class="opt">(optional)</span></label><input type="text" id="name" name="name" autocomplete="name"></div>
+      <div><label for="mission">Mission</label><input type="text" id="mission" name="mission" placeholder="e.g. Ecuador Quito South"></div>
+      <div><label for="dateHome">Date home</label><input type="date" id="dateHome" name="dateHome"></div>
+      <div><label for="ageHome">Age when you got home</label><input type="number" id="ageHome" name="ageHome" min="16" max="99" inputmode="numeric"></div>
+      <div><label for="next">What came next? <span class="hint">School, work, etc.</span></label><input type="text" id="next" name="next"></div>
+      <div><label for="contact">Best way to reach you <span class="opt">(optional)</span></label><input type="text" id="contact" name="contact" placeholder="Email or phone" autocomplete="email"></div>
+    </div>
+  </section>
+
+<style>
+.rail{position:relative;padding-left:34px}
+.rail::before{content:"";position:absolute;left:9px;top:12px;bottom:40px;border-left:2px dashed var(--line)}
+.stop{position:relative}
+.stop::before{content:"";position:absolute;left:-31px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--acc)}
+.stop.done::before{background:var(--acc)}
+.when{display:inline-block;font-size:13px;font-weight:600;color:var(--acc);background:var(--acc2);border-radius:99px;padding:2px 10px;margin-bottom:6px}
+</style>
+  <section class="grp" aria-labelledby="h-time">
+    <h2 id="h-time">The timeline</h2>
+    <div class="rail">
+      <div class="q stop"><span class="when">Week 1</span><label for="q1"><span class="qn">1.</span>Describe a moment from your first week home that surprised you, good or bad.</label><textarea id="q1" name="q1"></textarea></div>
+      <div class="q stop"><span class="when">Month 1</span><label for="q2"><span class="qn">2.</span>What did a normal day look like? What filled the space your mission schedule used to fill?</label><textarea id="q2" name="q2"></textarea></div>
+      <div class="q stop"><span class="when">Month 3</span><label for="q3"><span class="qn">3.</span>What had settled down by then, and what were you still struggling with?</label><textarea id="q3" name="q3"></textarea></div>
+      <div class="q stop"><span class="when">Months 6 to 12</span><label for="q4"><span class="qn">4.</span>When did you start to feel "normal" again, if you have? <span class="opt">(optional)</span></label><textarea id="q4" name="q4"></textarea></div>
+    </div>
+  </section>
+
+  <section class="grp" aria-labelledby="h-mat">
+    <h2 id="h-mat">What mattered</h2>
+    <div class="q"><label for="q5"><span class="qn">5.</span>What was the hardest part of coming home, and when did it hit hardest?</label><textarea id="q5" name="q5"></textarea></div>
+    <div class="q"><label for="q6"><span class="qn">6.</span>What habit, person, or practice kept you going? Did you keep it up from the mission or start it after?</label><textarea id="q6" name="q6"></textarea></div>
+    <div class="q"><label for="q7"><span class="qn">7.</span>What did you expect to be hard that turned out fine, or the other way around?</label><textarea id="q7" name="q7"></textarea></div>
+    <div class="q"><label for="q8"><span class="qn">8.</span>Is there anything you wish someone had told you, or done for you, in your first month?</label><textarea id="q8" name="q8"></textarea></div>
+  </section>
+
+<style>
+.scale{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px;margin:8px 0 6px}
+.scale label{margin:0;font-weight:500;cursor:pointer}
+.scale input{position:absolute;opacity:0;pointer-events:none}
+.scale span{display:grid;place-items:center;height:46px;border:1px solid var(--line);border-radius:10px;background:var(--field);font-variant-numeric:tabular-nums}
+.scale input:checked+span{background:var(--acc);border-color:var(--acc);color:var(--bg);font-weight:600}
+.ends{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-bottom:12px}
+@media(max-width:420px){.scale{grid-template-columns:repeat(5,minmax(0,1fr))}}
+</style>
+  <section class="grp" aria-labelledby="h-back">
+    <h2 id="h-back">Looking back</h2>
+    <div class="q"><label for="q9"><span class="qn">9.</span>If you could talk to yourself on the day you were released, what would you say?</label><textarea id="q9" name="q9"></textarea></div>
+    <fieldset class="q" style="border:0;padding:0;margin:0 0 26px">
+      <legend class="lab"><span class="qn">10.</span>On a scale of 1 to 10, how hard was the transition, and why that number?</legend>
+      <div class="scale" id="scale"></div>
+      <div class="ends"><span>1 · easy</span><span>10 · very hard</span></div>
+      <label for="q10why" class="hint" style="margin-bottom:6px">Why that number?</label>
+      <textarea id="q10why" name="q10why" style="min-height:80px"></textarea>
+    </fieldset>
+  </section>
+
+<style>
+.checks label{display:flex;gap:12px;align-items:flex-start;font-weight:500;padding:10px 12px;border:1px solid var(--line);border-radius:10px;margin-bottom:8px;cursor:pointer;min-height:46px}
+.checks input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--acc);flex:none}
+.checks .sep{font-weight:600;margin:18px 0 8px}
+.thanks{font-family:Newsreader,Georgia,serif;font-style:italic;font-size:20px;color:var(--acc);margin:28px 0 0}
+</style>
+<style>
+.drop{display:block;border:2px dashed var(--line);border-radius:14px;padding:26px 18px;text-align:center;background:var(--field);cursor:pointer;transition:border-color .2s,background .2s}
+.drop.over,.drop:focus-within{border-color:var(--acc);background:var(--acc2)}
+.drop input{position:absolute;opacity:0;width:1px;height:1px}
+.drop strong{display:block;font-size:17px;color:var(--acc)}
+.drop svg{width:40px;height:40px;color:var(--acc);margin-bottom:6px}
+.files{list-style:none;padding:0;margin:12px 0 0}
+.files li{display:flex;gap:10px;align-items:center;flex-wrap:wrap;border:1px solid var(--line);border-radius:10px;padding:8px 8px 8px 14px;margin-bottom:8px}
+.files .fn{flex:1 1 160px;overflow-wrap:anywhere;font-weight:500}
+.files .fs{font-size:13px;color:var(--mute);white-space:nowrap}
+.files .fs.err{color:#c0392b}.files .fs.ok{color:var(--ok)}
+.files button{min-height:40px;padding:0 14px;font-size:14px}
+#upOff{display:none;color:var(--mute);font-size:14px;margin-top:8px}
+</style>
+  <section class="grp" aria-labelledby="h-up">
+    <h2 id="h-up">Share a recording or file <span class="opt" style="font-family:'Public Sans',sans-serif;font-size:15px">(optional)</span></h2>
+    <p style="margin:0 0 14px">Rather talk than type? Upload a video or voice recording, a photo, or a document. You can do this instead of, or as well as, the written answers.</p>
+    <label class="drop" id="drop">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
+      <strong>Tap to choose files, or drag them here</strong>
+      <span class="hint">Video, audio, photos, PDF or text · up to 25 MB each</span>
+      <input type="file" id="fileIn" multiple accept="video/*,audio/*,image/*,application/pdf,text/plain,.txt,.md,.mp3,.wav,.m4a">
+    </label>
+    <p id="upOff">Uploads aren't available for you here yet. You can still send your written answers.</p>
+    <ul class="files" id="fileList"></ul>
+  </section>
+
+  <section class="grp" aria-labelledby="h-perm">
+    <h2 id="h-perm">Permission</h2>
+    <div class="checks">
+      <label><input type="checkbox" name="followUp" id="followUp">Yes, you can follow up with me.</label>
+      <p class="sep" id="quoteLab">How may I use your words?</p>
+      <div role="radiogroup" aria-labelledby="quoteLab">
+        <label><input type="radio" name="quote" value="with-name">Quote me with my name.</label>
+        <label><input type="radio" name="quote" value="anonymous">Quote me, but leave my name out.</label>
+        <label><input type="radio" name="quote" value="no-quote">Please don't quote me.</label>
+      </div>
+    </div>
+    <p class="thanks">Thank you for sharing your story. It will help someone else find their footing.</p>
+  </section>
+</form>
+
+<style>
+.bar{position:fixed;left:0;right:0;bottom:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:12px 0 calc(12px + env(safe-area-inset-bottom))}
+.bar .wrap{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.status{flex:1 1 200px;font-size:14px;color:var(--mute)}
+.status.ok{color:var(--ok);font-weight:600}
+button{font:inherit;font-weight:600;border-radius:10px;min-height:46px;padding:0 20px;cursor:pointer;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+button.pri{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+button:disabled{opacity:.55;cursor:default}
+.prog{height:4px;background:var(--line);border-radius:4px;overflow:hidden;flex-basis:100%}
+.prog i{display:block;height:100%;width:0;background:var(--acc);transition:width .3s}
+</style>
+<div class="bar">
+  <div class="wrap">
+    <div class="prog" aria-hidden="true"><i id="progI"></i></div>
+    <span class="status" id="status" role="status">0 of 10 questions answered</span>
+    <button type="button" id="copyBtn" hidden>Copy my answers</button>
+    <button type="submit" form="f" class="pri" id="sendBtn">Send my story</button>
+  </div>
+</div>
+
+
+<script>
+{
+// ▼ Paste your Google Apps Script web app URL here (see SETUP.md)
+const SCRIPT_URL="PASTE_YOUR_WEB_APP_URL_HERE";
+// ▲
+
+const QS=[["q1","Week 1 — surprising moment"],["q2","Month 1 — a normal day"],["q3","Month 3 — settled vs. struggling"],["q4","Months 6–12 — feeling normal"],["q5","Hardest part"],["q6","What kept you going"],["q7","Expected vs. actual"],["q8","Wish someone had told you"],["q9","Advice to release-day self"],["q10why","Why that number"]];
+const FACTS=[["name","Name"],["mission","Mission"],["dateHome","Date home"],["ageHome","Age home"],["next","What came next"],["contact","Contact"]];
+const QUOTE={"with-name":"Quote with name","anonymous":"Quote without name","no-quote":"Do not quote"};
+const KEY="coming-home-draft-v1",SENT="coming-home-sent-v1",MAX=25*1048576;
+const f=document.getElementById("f"),st=document.getElementById("status"),send=document.getElementById("sendBtn");
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ready=/^https:\/\/script\.google\.com\//.test(SCRIPT_URL);
+
+async function post(body){
+  const r=await fetch(SCRIPT_URL,{method:"POST",body:JSON.stringify(body)}); // text/plain: no CORS preflight
+  const j=await r.json();
+  if(!j.ok)throw new Error(j.error||"Failed");
+  return j;
+}
+
+let files=[];
+const fmt=b=>b>1048576?(b/1048576).toFixed(1)+" MB":Math.max(1,Math.round(b/1024))+" KB";
+function renderFiles(){
+  document.getElementById("fileList").innerHTML=files.map((x,i)=>{
+    const s=x.status==="up"?`<span class="fs">Uploading…</span>`:x.status==="err"?`<span class="fs err">${esc(x.err)}</span>`:`<span class="fs ok">Uploaded · ${fmt(x.size||0)}</span>`;
+    return `<li><span class="fn">${esc(x.name)}</span>${s}${x.status==="up"?"":`<button type="button" data-rm="${i}">Remove</button>`}</li>`;
+  }).join("");
+}
+const toB64=file=>new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>res(String(r.result).split(",")[1]||"");r.onerror=rej;r.readAsDataURL(file);});
+async function addFiles(list){
+  for(const file of list){
+    const x={name:file.name,size:file.size,type:file.type,status:"up"};
+    files.push(x);renderFiles();
+    if(file.size>MAX){x.status="err";x.err="Too large (25 MB max)";renderFiles();continue;}
+    if(!ready){x.status="err";x.err="Uploads aren't set up yet";renderFiles();continue;}
+    try{
+      const j=await post({action:"upload",name:file.name,type:file.type||"application/octet-stream",data:await toB64(file)});
+      x.url=j.url;x.id=j.id;x.status="done";
+    }catch(e){x.status="err";x.err="Upload failed — try again";}
+    renderFiles();update();
+  }
+}
+document.getElementById("fileIn").addEventListener("change",e=>{addFiles([...e.target.files]);e.target.value="";});
+const drop=document.getElementById("drop");
+["dragenter","dragover"].forEach(t=>drop.addEventListener(t,e=>{e.preventDefault();drop.classList.add("over")}));
+["dragleave","drop"].forEach(t=>drop.addEventListener(t,e=>{e.preventDefault();drop.classList.remove("over")}));
+drop.addEventListener("drop",e=>addFiles([...(e.dataTransfer?.files||[])]));
+document.getElementById("fileList").addEventListener("click",e=>{
+  const b=e.target.closest("[data-rm]");if(!b)return;
+  files.splice(+b.dataset.rm,1);renderFiles();update();
+});
+
+document.getElementById("scale").innerHTML=Array.from({length:10},(_,i)=>`<label><input type="radio" name="rating" value="${i+1}" aria-label="${i+1}"><span>${i+1}</span></label>`).join("");
+
+function collect(){
+  const d={};
+  for(const [k] of FACTS)d[k]=f.elements[k].value.trim();
+  for(const [k] of QS)d[k]=f.elements[k].value.trim();
+  d.rating=f.querySelector("input[name=rating]:checked")?.value||"";
+  d.followUp=f.elements.followUp.checked;
+  d.quote=f.querySelector("input[name=quote]:checked")?.value||"";
+  d.files=files.filter(x=>x.status==="done").map(({name,size,type,url,id})=>({name,size,type,url,id}));
+  return d;
+}
+function fill(d){
+  if(!d)return;
+  for(const [k] of [...FACTS,...QS])if(typeof d[k]==="string")f.elements[k].value=d[k];
+  f.querySelectorAll("input[name=rating]").forEach(r=>r.checked=r.value===String(d.rating||""));
+  f.elements.followUp.checked=!!d.followUp;
+  f.querySelectorAll("input[name=quote]").forEach(r=>r.checked=r.value===d.quote);
+  if(Array.isArray(d.files)){files=d.files.filter(x=>x&&x.url).map(x=>({...x,status:"done"}));renderFiles();}
+}
+function answered(d){let n=0;for(let i=1;i<=9;i++)if(d["q"+i])n++;if(d.rating||d.q10why)n++;return n;}
+let sentId=null;try{sentId=localStorage.getItem(SENT)}catch(e){}
+function update(save=true){
+  const d=collect(),n=answered(d);
+  document.getElementById("progI").style.width=(n*10)+"%";
+  st.className="status";st.textContent=`${n} of 10 questions answered`;
+  document.querySelectorAll(".stop").forEach(s=>s.classList.toggle("done",!!s.querySelector("textarea").value.trim()));
+  if(save)try{localStorage.setItem(KEY,JSON.stringify(d))}catch(e){}
+}
+try{fill(JSON.parse(localStorage.getItem(KEY)||"null"))}catch(e){}
+update(false);
+if(sentId){send.textContent="Update my story";st.className="status ok";st.textContent="You've already sent your story. Edit and press Update any time.";}
+f.addEventListener("input",()=>update());
+f.addEventListener("change",()=>update());
+
+function asText(d){
+  const L=["Coming Home: Returned Missionary Stories",""];
+  for(const [k,l] of FACTS)if(d[k])L.push(`${l}: ${d[k]}`);
+  L.push("");
+  QS.forEach(([k,l],i)=>{
+    if(k==="q10why"){L.push(`10. Transition difficulty: ${d.rating||"—"}/10`);if(d.q10why)L.push(d.q10why);}
+    else{L.push(`${i+1}. ${l}`);L.push(d[k]||"—");}
+    L.push("");
+  });
+  L.push(`Follow up: ${d.followUp?"Yes":"No"}`,`Quoting: ${QUOTE[d.quote]||"Not chosen"}`);
+  return L.join("\n");
+}
+document.getElementById("copyBtn").addEventListener("click",async()=>{
+  try{await navigator.clipboard.writeText(asText(collect()));st.className="status ok";st.textContent="Copied. Paste it into an email to Ben.";}
+  catch(e){st.textContent="Copy was blocked. Select your answers and copy them by hand.";}
+});
+
+f.addEventListener("submit",async e=>{
+  e.preventDefault();
+  const d=collect();
+  if(files.some(x=>x.status==="up")){st.className="status";st.textContent="Please wait for your files to finish uploading.";return;}
+  if(!answered(d)&&!d.name&&!d.mission&&!d.files.length){st.className="status";st.textContent="Add at least one answer or file before sending.";return;}
+  if(!ready){st.className="status";st.textContent="Sending isn't set up yet. Please use Copy my answers.";document.getElementById("copyBtn").hidden=false;return;}
+  send.disabled=true;send.textContent="Sending…";
+  try{
+    const j=await post({action:"submit",responseId:sentId||"",...d,quote:QUOTE[d.quote]||""});
+    sentId=j.responseId;try{localStorage.setItem(SENT,sentId)}catch(err){}
+    st.className="status ok";st.textContent="Thank you! Your story was sent. You can come back and update it.";
+    send.textContent="Update my story";
+  }catch(err){
+    st.className="status";st.textContent="That didn't send. Check your connection and press Send again.";
+    send.textContent=sentId?"Update my story":"Send my story";document.getElementById("copyBtn").hidden=false;
+  }
+  send.disabled=false;
+});
+}
+</script>
+</body>
+</html>

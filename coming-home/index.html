@@ -38,7 +38,7 @@ header h1{font-size:clamp(32px,6vw,48px)}
     <h1>Coming Home: Returned Missionary Stories</h1>
     <p class="sub">Help build a homecoming guide for missionaries returning home</p>
     <div class="intro">
-      <p>My name is Ben Harris. I'm 22, and I served in the Ecuador Quito South Mission. When I came home, I had a hard time adjusting back to "normal" life. That led me to start talking with other returned missionaries, and now I'm gathering their stories to help make the return home easier for those who come after us. I'm reaching out because your experience could help someone going through the same thing.</p>
+      <p>My name is Ben Harris. I'm 22, and I served in the Ecuador Quito South Mission from Sept. 2024 to Sept. 2026. When I came home, I had a harder time than I thought adjusting back to "normal" life. That led me to start talking with other returned missionaries about their experiences, and now I'm gathering their stories to help make their integration back into society easier for those who come after us. I'm reaching out because your experience could help someone going through a similar experience.</p>
       <p>This takes about 10 to 15 minutes. Short answers are great, and if there's anything else you'd like to share, please add it. Anything helps. Thank you!</p>
     </div>
     <div class="howto"><strong>Reply any way that works for you.</strong> Fill in this form, reply by email with the question numbers, or send a voice recording or video. Any response is welcome and wanted.</div>
@@ -62,6 +62,19 @@ input:focus-visible,textarea:focus-visible,button:focus-visible,.scale input:foc
 .opt{font-weight:400;color:var(--mute);font-size:14px}
 </style>
 <form id="f" class="wrap" novalidate>
+
+  <section class="grp" aria-labelledby="h-up" style="padding-top:24px">
+    <h2 id="h-up">Share a recording or file <span class="opt" style="font-family:'Public Sans',sans-serif;font-size:15px">(optional)</span></h2>
+    <p style="margin:0 0 14px">Rather talk than type? Upload a video or voice recording, a photo, or a document. You can do this instead of, or as well as, the written answers below.</p>
+    <label class="drop" id="drop">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
+      <strong>Tap to choose files, or drag them here</strong>
+      <span class="hint">Video, audio, photos, PDF or text · up to 25 MB each</span>
+      <input type="file" id="fileIn" multiple accept="video/*,audio/*,image/*,application/pdf,text/plain,.txt,.md,.mp3,.wav,.m4a">
+    </label>
+    <p id="upOff">Uploads aren't available for you here yet. You can still send your written answers.</p>
+    <ul class="files" id="fileList"></ul>
+  </section>
 
   <section class="grp" aria-labelledby="h-facts">
     <h2 id="h-facts">Quick facts</h2>
@@ -142,19 +155,6 @@ input:focus-visible,textarea:focus-visible,button:focus-visible,.scale input:foc
 .files button{min-height:40px;padding:0 14px;font-size:14px}
 #upOff{display:none;color:var(--mute);font-size:14px;margin-top:8px}
 </style>
-  <section class="grp" aria-labelledby="h-up">
-    <h2 id="h-up">Share a recording or file <span class="opt" style="font-family:'Public Sans',sans-serif;font-size:15px">(optional)</span></h2>
-    <p style="margin:0 0 14px">Rather talk than type? Upload a video or voice recording, a photo, or a document. You can do this instead of, or as well as, the written answers.</p>
-    <label class="drop" id="drop">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
-      <strong>Tap to choose files, or drag them here</strong>
-      <span class="hint">Video, audio, photos, PDF or text · up to 25 MB each</span>
-      <input type="file" id="fileIn" multiple accept="video/*,audio/*,image/*,application/pdf,text/plain,.txt,.md,.mp3,.wav,.m4a">
-    </label>
-    <p id="upOff">Uploads aren't available for you here yet. You can still send your written answers.</p>
-    <ul class="files" id="fileList"></ul>
-  </section>
-
   <section class="grp" aria-labelledby="h-perm">
     <h2 id="h-perm">Permission</h2>
     <div class="checks">
